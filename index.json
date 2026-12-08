@@ -1,0 +1,19 @@
+{
+  "playbooks": [
+    {
+      "name": "search-sharepoint",
+      "description": "Search your SharePoint and OneDrive files via the microsoft365_search tool (REST over the signed-in session) — filter by document type, site, author, and date.",
+      "file": "search-sharepoint.md"
+    },
+    {
+      "name": "search-mail",
+      "description": "Search your Outlook mail via the microsoft365_search tool (REST over the signed-in session) — filter by sender, time, and keywords; falls back to the Outlook web UI if the endpoint errors.",
+      "file": "search-mail.md"
+    },
+    {
+      "name": "create-files",
+      "description": "Create plain-text and markdown files with the create_file tool, using clean filenames and well-structured content.",
+      "file": "create-files.md"
+    }
+  ]
+}
